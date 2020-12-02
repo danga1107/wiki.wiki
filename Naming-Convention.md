@@ -31,5 +31,7 @@ ex. m_unCamelCase
 * 이름 앞에 변수의 타입을 접두어로 하여 표기
 * 접두어의 종류에는 ch - char, db - double, str - string, b - boolean 등이 있다.
 ### 3. 같이 보기
-* Microsoft의 Coding Style Conventions [https://docs.microsoft.com/ko-kr/windows/win32/stg/coding-style-conventions?redirectedfrom=MSDN](https://docs.microsoft.com/ko-kr/windows/win32/stg/coding-style-conventions?redirectedfrom=MSDN)
-* 헝가리안 표기법 [https://namu.wiki/w/%ED%97%9D%EA%B0%80%EB%A6%AC%EC%95%88%20%ED%91%9C%EA%B8%B0%EB%B2%95](https://namu.wiki/w/%ED%97%9D%EA%B0%80%EB%A6%AC%EC%95%88%20%ED%91%9C%EA%B8%B0%EB%B2%95)
+* Microsoft의 Coding Style Conventions  
+[https://docs.microsoft.com/ko-kr/windows/win32/stg/coding-style-conventions?redirectedfrom=MSDN](https://docs.microsoft.com/ko-kr/windows/win32/stg/coding-style-conventions?redirectedfrom=MSDN)
+* 헝가리안 표기법  
+[https://namu.wiki/w/%ED%97%9D%EA%B0%80%EB%A6%AC%EC%95%88%20%ED%91%9C%EA%B8%B0%EB%B2%95](https://namu.wiki/w/%ED%97%9D%EA%B0%80%EB%A6%AC%EC%95%88%20%ED%91%9C%EA%B8%B0%EB%B2%95)
