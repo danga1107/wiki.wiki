@@ -1,4 +1,5 @@
-# function to set terminal title
+```
+# function to set terminal title  
 function set-title(){
   if [[ -z "$ORIG" ]]; then
     ORIG="$PS1"
@@ -6,3 +7,4 @@ function set-title(){
   TITLE="\[\e]2;$*\a\]"
   PS1="${ORIG}${TITLE}"
 }
+```
